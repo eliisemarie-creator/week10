@@ -1,0 +1,10 @@
+Stick
+Lightsaber
+Bottle
+Paper
+A Rock
+Tree
+Fire
+Lava
+Sword
+Axe
